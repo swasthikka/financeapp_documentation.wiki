@@ -117,7 +117,9 @@ Development Constraint: Must adhere to defined project milestones and schedule.
 3.4.1. Reporting: The System shall display a dashboard with a visual breakdown (e.g., Pie Chart) of spending by category for the current month budget.
 
 ## **4. Interface Requirements**
-### 4.1 User Interfaces (UI) Design: UI shall follow modern, responsive design principles (React).
+### 4.1 User Interfaces (UI) Design: 
+
+UI shall follow modern, responsive design principles (React).
 
 Accessibility: UI shall be easily navigable on both desktop and mobile screen sizes.
 
@@ -133,17 +135,22 @@ Database: The application shall interface with a single SQLite database instance
 
 ## **5. Performance Requirements**
 
-### 5.1 Response Time: The dashboard and transaction lists shall load within 3 seconds for an average dataset of up to 5,000 transactions.
+### 5.1 Response Time: 
+The dashboard and transaction lists shall load within 3 seconds for an average dataset of up to 5,000 transactions.
 
-### 5.2 Scalability: The database structure (SQLite) shall support a single user storing up to 10,000 records without noticeable degradation in performance.
+### 5.2 Scalability: 
+The database structure (SQLite) shall support a single user storing up to 10,000 records without noticeable degradation in performance.
 
 ## 6. Design Constraints
 
-### 6.1 Technical Stack: The primary programming language is Python (Django) for the backend and JavaScript (React) for the frontend. Deviation requires formal approval.
+### 6.1 Technical Stack: 
+The primary programming language is Python (Django) for the backend and JavaScript (React) for the frontend. Deviation requires formal approval.
 
-### 6.2 Database Choice: The initial database must be SQLite 3 to ensure easy deployment and maintainability for a lightweight application.
+### 6.2 Database Choice: 
+The initial database must be SQLite 3 to ensure easy deployment and maintainability for a lightweight application.
 
-### 6.3 Development Standard: All code must adhere to respective coding standards (e.g., PEP 8 for Python).
+### 6.3 Development Standard: 
+All code must adhere to respective coding standards (e.g., PEP 8 for Python).
 
 ## **7. Non-Functional Attributes**
 
