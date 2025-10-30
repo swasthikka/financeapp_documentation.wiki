@@ -1,6 +1,8 @@
 ## 1. Overview
 The Personal Finance and Budgeting App is built using the Django framework for backend logic, SQLite for database management, and React for the frontend interface. The codebase follows a modular structure with clear separation between models, views, serializers, and templates, ensuring readability, scalability, and maintainability.
 ## 2. Project Structure
+<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/bc7a1e50-7d28-4bcd-8b09-8a531bf8ee6d" />
+
 ## 3. Backend Code Description
 ### Models
 User: Uses Django’s built-in User model for authentication.
